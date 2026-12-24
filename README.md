@@ -23,7 +23,7 @@ Then open http://localhost:8000.
 
 ## Publish
 
-1. In GitHub, open **Settings → Pages** for this repository.
+1. In GitHub, open **Settings → Pages** for this repository. This one-time step must be done by the repository owner; the connected automation token cannot create the Pages site.
 2. Under **Build and deployment**, choose **GitHub Actions** as the source.
 3. Push a change to the `site/` folder (or run the workflow manually under **Actions**).
 4. When the workflow succeeds, the project site should be available at:
