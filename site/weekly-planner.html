@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Printable Weekly Study Planner | StudyKit Atlas</title>
+<meta name="description" content="A clean, free weekly study planner. Print it or save it as a PDF and plan your priorities for the week.">
+<style>
+:root{--ink:#17343c;--muted:#687b80;--line:#d8e1dc;--soft:#edf3ed;--teal:#167c72}
+*{box-sizing:border-box}body{margin:0;background:#eef2ed;color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:900px;margin:32px auto;padding:28px;background:#fffefa;border:1px solid var(--line);border-radius:20px}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;border-bottom:2px solid var(--ink);padding-bottom:18px}
+.brand{font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;font-weight:850;color:var(--teal)}
+h1{font-size:2.5rem;line-height:1.05;letter-spacing:-.05em;margin:8px 0}
+.subtitle{color:var(--muted);margin:0}.week-of{min-width:160px;font-size:.8rem;color:var(--muted)}
+.line{border-bottom:1px solid #aebfba;height:28px}
+.toolbar{display:flex;gap:10px;margin:20px 0}.toolbar button,.toolbar a{border:0;border-radius:30px;padding:10px 16px;background:var(--teal);color:white;text-decoration:none;font-weight:750;cursor:pointer}
+.toolbar .quiet{background:var(--soft);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:18px}
+.day{border:1px solid var(--line);border-radius:12px;min-height:280px;padding:12px}.day h2{font-size:.88rem;margin:0 0 12px;color:var(--teal)}
+.task-line{height:35px;border-bottom:1px solid #dce4df}
+.bottom{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.panel{border:1px solid var(--line);border-radius:12px;padding:13px;min-height:132px}.panel h2{font-size:.9rem;margin:0 0 9px}
+.check{height:26px;border-bottom:1px solid #dce4df;color:var(--muted);font-size:.78rem}
+footer{margin-top:18px;color:var(--muted);font-size:.75rem;display:flex;justify-content:space-between}
+@media(max-width:650px){.wrap{margin:10px;padding:17px}.grid{grid-template-columns:repeat(2,1fr)}.day{min-height:210px}.bottom{grid-template-columns:1fr}header{display:block}.week-of{margin-top:18px}}
+@media print{body{background:white}.wrap{margin:0;max-width:none;border:0;border-radius:0;padding:0}.toolbar{display:none}@page{size:A4 landscape;margin:12mm}.grid{grid-template-columns:repeat(5,1fr)}.day{min-height:245px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header><div><div class="brand">StudyKit Atlas · Print edition</div><h1>My weekly study plan</h1><p class="subtitle">A realistic plan beats a perfect plan. Choose a few priorities and leave room to rest.</p></div><div class="week-of">WEEK OF<div class="line"></div></div></header>
+<div class="toolbar"><button onclick="window.print()">Print / Save as PDF</button><a class="quiet" href="./">Back to free tools</a></div>
+<section class="grid" aria-label="Weekly planner days">
+<div class="day"><h2>MONDAY</h2><div class="task-line"></div><div class="task-line"></div><div class="task-line"></div><div class="task-line"></div><div class="task-line"></div></div>
+<div class="day"><h2>TUESDAY</h2><div class="task-line"></div><div class="task-line"></div><div class="task-line"></div><div class="task-line"></div><div class="task-line"></div></div>
+<div class="day"><h2>WEDNESDAY</h2><div class="task-line"></div><div class="task-line"></div><div class="task-line"></div><div class="task-line"></div><div class="task-line"></div></div>
+<div class="day"><h2>THURSDAY</h2><div class="task-line"></div><div class="task-line"></div><div class="task-line"></div><div class="task-line"></div><div class="task-line"></div></div>
+<div class="day"><h2>FRIDAY</h2><div class="task-line"></div><div class="task-line"></div><div class="task-line"></div><div class="task-line"></div><div class="task-line"></div></div>
+</section>
+<section class="bottom">
+<div class="panel"><h2>My top three priorities</h2><div class="check">1.</div><div class="check">2.</div><div class="check">3.</div></div>
+<div class="panel"><h2>End-of-week reflection</h2><div class="check">One thing that went well:</div><div class="check">One thing to adjust:</div><div class="check">Next week's first step:</div></div>
+</section>
+<footer><span>Keep sessions focused and take breaks.</span><span>studykitatlas · Free study tools</span></footer>
+</main>
+</body></html>
