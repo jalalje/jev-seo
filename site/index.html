@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudyKit Atlas — Free Study Tools & Printable Planners</title>
+  <meta name="description" content="Plan your week, calculate the score you need, and focus with free, simple study tools. Includes a printable weekly study planner and practical study guides.">
+  <meta name="theme-color" content="#132b35">
+  <meta property="og:title" content="StudyKit Atlas — Make your next study session count">
+  <meta property="og:description" content="Free study planners, grade calculators, focus timers, and practical learning guides.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://jalalje.github.io/jev-seo/">
+  <style>
+    :root{--ink:#142d36;--muted:#60757b;--paper:#f7f7f1;--card:#fffefa;--line:#e5e9e2;--teal:#167c72;--teal-dark:#105d56;--lime:#d7f06c;--coral:#ef8f72;--blue:#dcecf0;--shadow:0 18px 45px rgba(20,45,54,.08)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--teal-dark);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--ink)}button,input,select{font:inherit}
+    .wrap{width:min(1120px,calc(100% - 40px));margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+    .brand{display:flex;gap:11px;align-items:center;text-decoration:none;color:var(--ink);font-weight:850;letter-spacing:-.04em;font-size:1.15rem}
+    .brand-mark{width:36px;height:36px;display:grid;place-items:center;border-radius:12px;background:var(--lime);font-weight:900}
+    nav{display:flex;gap:24px;align-items:center}nav a{color:var(--muted);font-size:.93rem;text-decoration:none;font-weight:650}nav a:hover{color:var(--ink)}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:12px 18px;background:var(--teal);color:white;text-decoration:none;font-weight:750;cursor:pointer;transition:transform .15s,background .15s}
+    .button:hover{background:var(--teal-dark);color:white;transform:translateY(-1px)}.button.secondary{background:#edf3ed;color:var(--ink)}.button.secondary:hover{background:#e0eae2}
+    .hero{padding:55px 0 68px;display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+    .eyebrow{font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;color:var(--teal);font-weight:850}
+    h1{font-size:clamp(2.8rem,6vw,5.15rem);line-height:.99;letter-spacing:-.065em;margin:14px 0 22px;max-width:680px}
+    .hero p{color:var(--muted);font-size:1.12rem;max-width:560px;margin:0 0 26px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero-note{font-size:.82rem;color:var(--muted);margin-top:18px}
+    .visual{min-height:390px;border-radius:32px;background:#dcece5;position:relative;overflow:hidden;padding:28px;box-shadow:var(--shadow)}
+    .visual:before{content:"";position:absolute;width:300px;height:300px;background:var(--lime);border-radius:50%;right:-85px;top:-100px}
+    .visual:after{content:"";position:absolute;width:210px;height:210px;background:var(--coral);border-radius:50%;left:-85px;bottom:-105px;opacity:.8}
+    .sheet{position:relative;z-index:1;background:var(--card);border-radius:20px;padding:24px;max-width:370px;margin:14px auto;box-shadow:0 20px 45px rgba(20,45,54,.12);transform:rotate(-3deg)}
+    .sheet-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.sheet-title{font-weight:850;font-size:1.12rem}.tiny-label{font-size:.72rem;color:var(--muted);font-weight:700}
+    .week{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}.day{background:#f2f5ed;border-radius:10px;padding:8px 5px;text-align:center;font-size:.7rem;color:var(--muted)}.day strong{display:block;color:var(--ink);font-size:.9rem;margin-bottom:7px}
+    .task{height:7px;border-radius:10px;margin:5px auto;width:80%;background:#9acbc0}.task:nth-child(3){background:#f2b29b}.task:nth-child(4){background:#c4d56c}
+    .progress{height:9px;border-radius:20px;background:#eef1e8;overflow:hidden;margin-top:22px}.progress span{display:block;width:72%;height:100%;background:var(--teal);border-radius:20px}
+    .section{padding:70px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:28px}.section h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;letter-spacing:-.05em;margin:8px 0}.section-head p{max-width:490px;color:var(--muted);margin:0}
+    .tool-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tool-card,.feature-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 8px 25px rgba(20,45,54,.035)}
+    .tool-card h3,.feature-card h3{font-size:1.18rem;letter-spacing:-.025em;margin:10px 0 7px}.tool-card p,.feature-card p{font-size:.92rem;color:var(--muted);margin:0 0 18px}
+    .tool-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:14px;background:#e5f2ed;font-size:1.2rem}.field{display:grid;gap:6px;margin:13px 0}.field label{font-size:.84rem;font-weight:750}.field input,.field select{width:100%;border:1px solid #d9e0da;background:#fff;border-radius:11px;padding:11px 12px;color:var(--ink);outline:none}
+    .field input:focus,.field select:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(22,124,114,.12)}
+    .result{min-height:46px;background:#f0f5ed;border-radius:12px;padding:12px;margin-top:12px;color:var(--teal-dark);font-weight:750;font-size:.9rem}
+    .timer-face{font-size:2.6rem;letter-spacing:-.05em;font-weight:850;text-align:center;padding:12px 0 4px;font-variant-numeric:tabular-nums}.timer-actions{display:flex;gap:8px}.timer-actions .button{flex:1;padding:10px}
+    .planner-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:18px}.planner-form{background:#eaf1e9;border-radius:22px;padding:25px}.planner-output{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:25px;min-height:300px}
+    .planner-output h3{margin:0 0 15px}.days-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.day-plan{border:1px solid var(--line);border-radius:14px;padding:13px}.day-plan strong{display:block;margin-bottom:7px}.session{font-size:.85rem;color:var(--muted);padding:6px 0;border-top:1px solid var(--line)}
+    .feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.feature-card{display:flex;gap:18px;align-items:flex-start}.feature-card .tool-icon{flex:none}
+    .quote{margin:65px 0;background:var(--ink);color:white;padding:38px;border-radius:25px;display:flex;justify-content:space-between;gap:28px;align-items:center}.quote h2{font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.12;letter-spacing:-.04em;margin:0;max-width:600px}.quote p{color:#c3d1d1;margin:8px 0 0}
+    .faq{max-width:790px}.faq details{border-bottom:1px solid var(--line);padding:17px 0}.faq summary{font-weight:800;cursor:pointer}.faq details p{color:var(--muted);margin:10px 0 0}
+    footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:.86rem}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-links{display:flex;gap:18px}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:30px;padding-top:35px}.visual{min-height:330px}.tool-grid{grid-template-columns:1fr 1fr}.planner-layout{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:10px}}
+    @media(max-width:580px){.wrap{width:min(100% - 28px,1120px)}nav{gap:12px}nav a:not(.button){display:none}.hero{padding:24px 0 48px}h1{font-size:3rem}.visual{padding:18px;min-height:300px}.sheet{padding:18px}.section{padding:48px 0}.tool-grid,.feature-grid{grid-template-columns:1fr}.quote{display:block;padding:27px}.quote .button{margin-top:20px}.days-grid{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"StudyKit Atlas","url":"https://jalalje.github.io/jev-seo/","description":"Free study tools, printable planners and practical learning guides."}
+  </script>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="./" aria-label="StudyKit Atlas home"><span class="brand-mark">S</span> StudyKit Atlas</a>
+    <nav aria-label="Main navigation">
+      <a href="#tools">Tools</a><a href="#planner">Planner</a><a href="#guides">Guides</a>
+      <a class="button" href="#tools">Use the free tools <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div>
+        <div class="eyebrow">A calmer way to study</div>
+        <h1>Make your next study session count.</h1>
+        <p>Simple tools for planning your week, working out your target grade, and protecting your focus. Free to use, with no account needed.</p>
+        <div class="hero-actions"><a class="button" href="#tools">Explore the tools <span aria-hidden="true">→</span></a><a class="button secondary" href="weekly-planner.html">Get the printable planner</a></div>
+        <div class="hero-note">Your entries stay in your browser. Nothing is sent to a server.</div>
+      </div>
+      <div class="visual" aria-label="Illustration of a weekly study planner">
+        <div class="sheet">
+          <div class="sheet-head"><div><div class="tiny-label">THIS WEEK</div><div class="sheet-title">Small steps add up.</div></div><span aria-hidden="true">✳</span></div>
+          <div class="week">
+            <div class="day"><strong>MON</strong><div class="task"></div><div class="task"></div><div class="task"></div></div>
+            <div class="day"><strong>TUE</strong><div class="task"></div><div class="task"></div><div class="task"></div></div>
+            <div class="day"><strong>WED</strong><div class="task"></div><div class="task"></div></div>
+            <div class="day"><strong>THU</strong><div class="task"></div><div class="task"></div><div class="task"></div></div>
+            <div class="day"><strong>FRI</strong><div class="task"></div><div class="task"></div></div>
+          </div>
+          <div class="tiny-label" style="margin-top:20px">WEEKLY PROGRESS</div><div class="progress"><span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tools" style="background:#eef2eb">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">The toolkit</div><h2>Three useful tools. Zero sign-up.</h2></div><p>Use them right here, on your phone or computer. The tools are designed to be quick, practical, and easy to revisit.</p></div>
+        <div class="tool-grid">
+          <article class="tool-card">
+            <div class="tool-icon" aria-hidden="true">◎</div><h3>Target grade calculator</h3><p>Find the score you need on your final assessment to reach your goal.</p>
+            <div class="field"><label for="current">Current coursework average (%)</label><input id="current" type="number" min="0" max="100" value="78"></div>
+            <div class="field"><label for="weight">Coursework weight (%)</label><input id="weight" type="number" min="1" max="99" value="60"></div>
+            <div class="field"><label for="target">Target overall grade (%)</label><input id="target" type="number" min="0" max="100" value="85"></div>
+            <button class="button" id="calculate" type="button">Calculate my target</button><div class="result" id="grade-result" role="status" aria-live="polite">Enter your numbers to see the required final score.</div>
+          </article>
+          <article class="tool-card">
+            <div class="tool-icon" aria-hidden="true">◷</div><h3>Focus timer</h3><p>Work in a focused block, then take a proper break away from the screen.</p>
+            <div class="timer-face" id="timer" aria-live="off">25:00</div>
+            <div class="field"><label for="minutes">Focus session (minutes)</label><select id="minutes"><option value="15">15 minutes</option><option value="25" selected>25 minutes</option><option value="40">40 minutes</option><option value="50">50 minutes</option></select></div>
+            <div class="timer-actions"><button class="button" id="start-timer" type="button">Start</button><button class="button secondary" id="reset-timer" type="button">Reset</button></div>
+            <div class="result" id="timer-status" role="status">Ready when you are.</div>
+          </article>
+          <article class="tool-card">
+            <div class="tool-icon" aria-hidden="true">▤</div><h3>Printable weekly planner</h3><p>Put your priorities on paper and decide what “done” looks like before you begin.</p>
+            <p><strong>Inside:</strong> a weekly overview, daily priorities, and a short reflection section.</p>
+            <a class="button" href="weekly-planner.html">Open the planner ↗</a>
+            <div class="result">Print it or save it as a PDF from your browser.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="planner">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Plan in minutes</div><h2>Build a balanced study week.</h2></div><p>List the subjects you want to work on and choose how much time you have. The planner spreads short sessions across the week.</p></div>
+        <div class="planner-layout">
+          <div class="planner-form">
+            <div class="field"><label for="subjects">Subjects (separate with commas)</label><input id="subjects" value="Math, Science, English, History" maxlength="160"></div>
+            <div class="field"><label for="hours">Study time per week</label><select id="hours"><option value="3">3 hours</option><option value="4">4 hours</option><option value="5" selected>5 hours</option><option value="6">6 hours</option><option value="7">7 hours</option><option value="8">8 hours</option><option value="10">10 hours</option></select></div>
+            <div class="field"><label for="days">Days available</label><select id="days"><option value="5" selected>5 days</option><option value="6">6 days</option></select></div>
+            <button class="button" id="make-plan" type="button">Create my week</button>
+            <div class="hero-note">Tip: leave one lighter day for review or rest.</div>
+          </div>
+          <div class="planner-output" id="plan-output" aria-live="polite">
+            <h3>Your study week</h3><p style="color:var(--muted)">Your suggested sessions will appear here. Edit the subjects and press “Create my week”.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="guides" style="background:#eef2eb">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Learn smarter</div><h2>Small habits, better learning.</h2></div><p>Clear, practical guides that help you use your study time well — without complicated systems.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card"><div class="tool-icon" aria-hidden="true">↻</div><div><h3>Try active recall</h3><p>Learn how to test what you remember instead of only rereading notes.</p><a href="guides/active-recall.html">Read the 5-minute guide →</a></div></article>
+          <article class="feature-card"><div class="tool-icon" aria-hidden="true">✎</div><div><h3>Make a weekly review</h3><p>Use the last few minutes of the week to notice what worked and adjust your plan.</p><a href="weekly-planner.html">Open the weekly planner →</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap quote">
+      <div><h2>You do not need a perfect plan. You need a plan you can actually use.</h2><p>Start with one subject and one focused session.</p></div>
+      <a class="button" style="background:var(--lime);color:var(--ink)" href="#planner">Build your week ↗</a>
+    </section>
+
+    <section class="section" style="padding-top:12px">
+      <div class="wrap faq">
+        <div class="eyebrow">Questions, answered</div><h2>About StudyKit Atlas</h2>
+        <details><summary>Are the tools really free?</summary><p>Yes. The planner, grade calculator, and focus timer are free to use in your browser. There is no account or subscription.</p></details>
+        <details><summary>Do you save the information I enter?</summary><p>No. The tools calculate results on your device. The site does not send your subjects, grades, or schedules to a server.</p></details>
+        <details><summary>How should I use the grade calculator?</summary><p>Enter your current average for the coursework portion, the percentage weight of that coursework, and your target overall grade. The calculator estimates the score needed on the remaining assessment.</p></details>
+        <details><summary>Can I print the planner?</summary><p>Yes. Open the weekly planner and use your browser’s Print command. You can also choose “Save as PDF”.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row"><div>© <span id="year"></span> StudyKit Atlas. Made for more focused study sessions.</div><div class="footer-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="guides/active-recall.html">Study guide</a></div></div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    document.getElementById("calculate").addEventListener("click", function () {
+      const current = Number(document.getElementById("current").value);
+      const weight = Number(document.getElementById("weight").value);
+      const target = Number(document.getElementById("target").value);
+      const out = document.getElementById("grade-result");
+      if (![current, weight, target].every(Number.isFinite) || current < 0 || current > 100 || weight <= 0 || weight >= 100 || target < 0 || target > 100) {
+        out.textContent = "Use grades from 0–100 and a coursework weight between 1–99%.";
+        return;
+      }
+      const needed = (target - current * (weight / 100)) / (1 - weight / 100);
+      if (needed <= 0) out.textContent = "You have already reached this target based on the numbers entered.";
+      else if (needed > 100) out.textContent = "This target is above the maximum possible score. Consider a revised target.";
+      else out.textContent = "You need about " + needed.toFixed(1) + "% on the remaining assessment.";
+    });
+
+    let secondsLeft = 25 * 60;
+    let timerId = null;
+    const timerFace = document.getElementById("timer");
+    const timerStatus = document.getElementById("timer-status");
+    function drawTimer() {
+      const mins = Math.floor(secondsLeft / 60);
+      const secs = secondsLeft % 60;
+      timerFace.textContent = String(mins).padStart(2, "0") + ":" + String(secs).padStart(2, "0");
+    }
+    document.getElementById("minutes").addEventListener("change", function () {
+      clearInterval(timerId); timerId = null;
+      secondsLeft = Number(this.value) * 60; drawTimer(); timerStatus.textContent = "Session length updated.";
+      document.getElementById("start-timer").textContent = "Start";
+    });
+    document.getElementById("start-timer").addEventListener("click", function () {
+      if (timerId) {
+        clearInterval(timerId); timerId = null; this.textContent = "Resume"; timerStatus.textContent = "Paused.";
+        return;
+      }
+      if (secondsLeft <= 0) secondsLeft = Number(document.getElementById("minutes").value) * 60;
+      this.textContent = "Pause"; timerStatus.textContent = "Focus on one task.";
+      timerId = setInterval(function () {
+        secondsLeft = Math.max(0, secondsLeft - 1); drawTimer();
+        if (secondsLeft === 0) {
+          clearInterval(timerId); timerId = null;
+          document.getElementById("start-timer").textContent = "Start again";
+          timerStatus.textContent = "Session complete. Take a short break.";
+        }
+      }, 1000);
+    });
+    document.getElementById("reset-timer").addEventListener("click", function () {
+      clearInterval(timerId); timerId = null;
+      secondsLeft = Number(document.getElementById("minutes").value) * 60;
+      drawTimer(); timerStatus.textContent = "Timer reset.";
+      document.getElementById("start-timer").textContent = "Start";
+    });
+
+    document.getElementById("make-plan").addEventListener("click", function () {
+      const subjects = document.getElementById("subjects").value.split(",").map(s => s.trim()).filter(Boolean).slice(0, 12);
+      const hours = Number(document.getElementById("hours").value);
+      const days = Number(document.getElementById("days").value);
+      const output = document.getElementById("plan-output");
+      if (!subjects.length) { output.textContent = "Add at least one subject to make your plan."; return; }
+      const dayNames = days === 6 ? ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"] : ["Monday","Tuesday","Wednesday","Thursday","Friday"];
+      const totalSessions = Math.max(days, Math.round(hours * 60 / 45));
+      const schedule = dayNames.map(() => []);
+      for (let i = 0; i < totalSessions; i++) {
+        const dayIndex = i % days;
+        const subject = subjects[i % subjects.length];
+        schedule[dayIndex].push(subject);
+      }
+      output.innerHTML = "<h3>Your study week</h3><div class='days-grid'>" + schedule.map((items, i) => {
+        const list = items.length ? items.map((subject, j) => "<div class='session'>" + (j + 1) + ". " + escapeText(subject) + " · 45 min</div>").join("") : "<div class='session'>Light review or rest</div>";
+        return "<div class='day-plan'><strong>" + dayNames[i] + "</strong>" + list + "</div>";
+      }).join("") + "</div><p style='color:var(--muted);font-size:.82rem;margin:16px 0 0'>Take a short break between sessions. Adjust the plan to fit your real week.</p><button class='button secondary' id='download-plan' type='button' style='margin-top:12px'>Download this plan</button>";
+      document.getElementById("download-plan").addEventListener("click", function () {
+        let text = "STUDYKIT ATLAS — WEEKLY STUDY PLAN\n\n";
+        schedule.forEach((items, i) => {
+          text += dayNames[i] + "\n";
+          if (!items.length) text += "  Light review or rest\n";
+          items.forEach((subject, j) => text += "  " + (j + 1) + ". " + subject + " — 45 minutes\n");
+          text += "\n";
+        });
+        const blob = new Blob([text], {type:"text/plain;charset=utf-8"});
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = url; link.download = "studykit-weekly-plan.txt";
+        document.body.appendChild(link); link.click(); link.remove(); URL.revokeObjectURL(url);
+      });
+    });
+    function escapeText(value) {
+      return value.replace(/[&<>"']/g, function (c) {
+        return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+      });
+    }
+  </script>
+</body>
+</html>
