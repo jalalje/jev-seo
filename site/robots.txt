@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jalalje.github.io/jev-seo/sitemap.xml
