@@ -5,7 +5,7 @@ A lightweight, static digital-product business starter: free study tools and pri
 ## What's included
 
 - **Homepage:** responsive landing page with a target-grade calculator, focus timer, and weekly planner generator.
-- **Printable planner:** print directly or save as PDF from the browser.
+- **Printable planner and exam prep pack:** four-page pack for goals, subject tracking, active recall, and weekly review; print directly or save as PDF from the browser.
 - **Study guide:** an original beginner-friendly guide to active recall.
 - **Privacy and terms pages:** explain that the current tools run locally and do not collect user-submitted study information.
 - **SEO basics:** page titles, descriptions, canonical URLs, robots.txt, and sitemap.xml.
